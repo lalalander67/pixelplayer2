@@ -16,7 +16,18 @@ import java.util.Locale
 import kotlin.math.max
 
 object Repo {
-    private val M = MediaStore.MediaColumns
+    private object M {
+        const val _ID = MediaStore.MediaColumns._ID
+        const val DISPLAY_NAME = MediaStore.MediaColumns.DISPLAY_NAME
+        const val SIZE = MediaStore.MediaColumns.SIZE
+        const val MIME_TYPE = MediaStore.MediaColumns.MIME_TYPE
+        const val DATE_MODIFIED = MediaStore.MediaColumns.DATE_MODIFIED
+        const val DATE_TAKEN = MediaStore.MediaColumns.DATE_TAKEN
+        const val DURATION = MediaStore.MediaColumns.DURATION
+        const val RELATIVE_PATH = MediaStore.MediaColumns.RELATIVE_PATH
+        const val WIDTH = MediaStore.MediaColumns.WIDTH
+        const val HEIGHT = MediaStore.MediaColumns.HEIGHT
+    }
 
     private fun q(ctx: Context, uri: Uri, proj: Array<String>, sel: String?, sort: String, row: (Cursor) -> Unit) {
         try {
