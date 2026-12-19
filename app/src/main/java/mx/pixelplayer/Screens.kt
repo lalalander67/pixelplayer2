@@ -1,3 +1,4 @@
+@file:OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 package mx.pixelplayer
 
 import android.graphics.Bitmap
